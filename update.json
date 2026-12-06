@@ -1,12 +1,12 @@
 {
-    "version":  "1.3.26",
+    "version":  "1.3.27",
     "installerFileName":  "YumiAgent-Setup.exe",
     "downloadUrl":  "https://github.com/Rushtell/YumiAgentInstaller/releases/download/yumi-agent-installer/YumiAgent-Setup.exe",
-    "publishedAtUtc":  "2026-12-06T07:43:37Z",
+    "publishedAtUtc":  "2026-12-06T10:36:50Z",
     "assets":  {
                    "windowsSetup":  {
                                         "fileName":  "YumiAgent-Setup.exe",
-                                        "sha256":  "dcb72fefb65527375457f8ba31ccf1df971e50cad0e5758568cd2884973c05a2"
+                                        "sha256":  "2aced1d82843647b4553c195c6261947702ccb170f8877ed3ee7ee7c52e3a6ef"
                                     }
                }
 }
